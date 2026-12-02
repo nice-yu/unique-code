@@ -22,7 +22,7 @@
               processUncoveredFiles="true">
         <include>
             <directory suffix=".php">src</directory>
-            <file>functions.php</file>
+            <file>src/functions.php</file>
         </include>
     </coverage>
 </phpunit>

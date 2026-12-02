@@ -8,7 +8,8 @@
     "homepage": "https://github.com/nice-yu/unique-code",
     "type": "library",
     "license": "MIT",
-    "minimum-stability": "dev",
+    "version": "1.1",
+    "prefer-stable": true,
     "authors": [
         {
             "name": "nice-yu",
@@ -19,17 +20,19 @@
         "php": ">=7.4"
     },
     "require-dev": {
-        "symfony/var-dumper": "^5.4",
-        "phpunit/phpunit": "9.6"
+        "phpunit/phpunit": "^9.6",
+        "symfony/var-dumper": "^5.4"
     },
     "autoload": {
         "files": [ "src/functions.php" ],
         "psr-4": { "NiceYu\\UniqueCode\\": "./src/" }
     },
     "autoload-dev": {
-        "files": [ "src/functions.php" ],
         "psr-4": {
             "NiceYu\\Tests\\": "./tests/"
         }
+    },
+    "scripts": {
+        "test": "phpunit"
     }
 }
